@@ -1,7 +1,7 @@
 # Calculator GUI
 
 ## Project Overview
-This project is a calculator application developed using Python and Tkinter. It lets users to perform basic mathematical calculations through a graphical user interface.
+This project is a calculator application developed using Python and Tkinter. It allows users to perform basic mathematical calculations through a graphical user interface.
 
 ## Features
 - Addition, subtraction, multiplication, and division
